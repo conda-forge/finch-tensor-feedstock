@@ -75,9 +75,10 @@ tests:
         - pyproject.toml
 
 about:
-  homepage: https://github.com/finch-tensor/finch-tensor
-  summary: Productive Sparse Array Programming
-  description: Sparse array programming backed by Finch.jl.
+  homepage: https://finch-tensor.org/
+  summary: Sparse tensor programming in pure-Python.
+  documentation: https://finch-tensor.org/finch-tensor/
+  repository: https://github.com/finch-tensor/finch-tensor
   license: MIT
   license_file: LICENSE
 
