@@ -1,5 +1,5 @@
 context:
-  version: "0.7.0"
+  version: "0.9.0"
 
 package:
   name: finch-tensor
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/f/finch-tensor/finch_tensor-${{ version }}.tar.gz
-    sha256: e7b3fd48fc804dbaec90b98556c44dd44a37517b0553d96dbe355786fdf99a7c
+    sha256: 4d2b5880fba7371d9f145f62b3aae91695bc037d06b4a8babb3eab410d6aa347
     patches:
       - patches/0001-use-conda-forge-hdf5.patch
 
@@ -24,7 +24,7 @@ build:
       src/finch/juliapkg.json
     rm -f src/finch/juliapkg.json.bak
     uv pip install --python ${{ PYTHON }} . -vv --no-deps
-  number: 2
+  number: 0
 
 requirements:
   host:
